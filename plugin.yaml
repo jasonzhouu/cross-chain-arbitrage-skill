@@ -1,0 +1,24 @@
+schema_version: 1
+name: cross-chain-arbitrage
+version: "1.2.0"
+description: "Same-token cross-chain arbitrage scanner. Direct route + USDC/USDT-hop fallbacks, slippage + MEV-protected execution, net-of-fee P&L. Uses only onchainos CLI."
+author:
+  name: "Jason Zhou"
+  github: "jasonzhouu"
+license: MIT
+category: trading-strategy
+tags:
+  - arbitrage
+  - cross-chain
+  - bridge
+  - dex
+  - onchainos
+  - multi-chain
+  - analytics
+
+components:
+  skill:
+    dir: "."
+
+api_calls: []
+type: community-developer
